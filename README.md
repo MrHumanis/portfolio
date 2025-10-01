@@ -1,10 +1,10 @@
 # Gamedev Portfolio
 
 ## Key Skills
-+ Ideas generating
-+ UI Design
-+ Basic Unity skills
-+ **English language C1 proficiency** : TPU C1 certificate [Google drive link](https://drive.google.com/file/d/1YmWLvDf7fqXmhi19TYp2ewX5ZeCvliTj/view?usp=sharing)
++ **Ideas generating**;
++ **UI Design**;
++ **Basic Unity skills**;
++ **English language C1 proficiency** : TPU C1 certificate [Google drive link](https://drive.google.com/file/d/1YmWLvDf7fqXmhi19TYp2ewX5ZeCvliTj/view?usp=sharing).
 ## Projects
 
 ### 2D platformer prototype
